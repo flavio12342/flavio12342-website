@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://flavio12342.github.io/flavio12342-website/sitemap.xml
